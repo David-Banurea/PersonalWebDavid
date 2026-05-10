@@ -1,0 +1,112 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+
+:root {
+    color-scheme: light;
+    --portfolio-ink: #172033;
+    --portfolio-muted: #657187;
+    --portfolio-soft: #f3f6fb;
+    --portfolio-line: #dbe3ef;
+}
+
+body {
+    color: var(--portfolio-ink);
+    font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.navbar-brand-mark {
+    align-items: center;
+    background: #0d6efd;
+    border-radius: .45rem;
+    color: #fff;
+    display: inline-flex;
+    font-weight: 800;
+    height: 2.25rem;
+    justify-content: center;
+    width: 2.25rem;
+}
+
+.section-pad {
+    padding-bottom: 5rem;
+    padding-top: 5rem;
+}
+
+.hero-panel,
+.project-visual {
+    background:
+        linear-gradient(135deg, rgba(13, 110, 253, .18), rgba(25, 135, 84, .16)),
+        var(--portfolio-soft);
+}
+
+.hero-initials {
+    align-items: center;
+    aspect-ratio: 1;
+    border: 1px solid rgba(13, 110, 253, .25);
+    border-radius: 1.25rem;
+    display: flex;
+    font-size: clamp(4rem, 12vw, 7rem);
+    font-weight: 800;
+    justify-content: center;
+    letter-spacing: 0;
+    max-width: 19rem;
+    width: 100%;
+}
+
+.eyebrow {
+    color: #0d6efd;
+    font-size: .85rem;
+    font-weight: 700;
+    letter-spacing: 0;
+    text-transform: uppercase;
+}
+
+.section-rule {
+    background: #0d6efd;
+    border-radius: 999px;
+    height: .25rem;
+    margin-inline: auto;
+    width: 5rem;
+}
+
+.skill-check {
+    align-items: center;
+    background: rgba(13, 110, 253, .12);
+    border-radius: 999px;
+    color: #0d6efd;
+    display: inline-flex;
+    font-size: .8rem;
+    font-weight: 800;
+    height: 1.4rem;
+    justify-content: center;
+    margin-right: .55rem;
+    width: 1.4rem;
+}
+
+.project-visual {
+    align-items: center;
+    color: #0d6efd;
+    display: flex;
+    font-size: 3.5rem;
+    font-weight: 800;
+    justify-content: center;
+    min-height: 13rem;
+}
+
+.contact-card {
+    background: var(--portfolio-soft);
+    border: 1px solid var(--portfolio-line);
+}
+
+.form-status {
+    display: none;
+}
+
+.form-status.is-visible {
+    display: block;
+}
+
+@media (max-width: 767.98px) {
+    .section-pad {
+        padding-bottom: 3.5rem;
+        padding-top: 3.5rem;
+    }
+}

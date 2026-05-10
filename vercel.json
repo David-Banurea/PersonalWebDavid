@@ -1,0 +1,15 @@
+{
+    "buildCommand": "npm run build",
+    "outputDirectory": "dist",
+    "cleanUrls": true,
+    "rewrites": [
+        {
+            "source": "/projects",
+            "destination": "/projects.html"
+        },
+        {
+            "source": "/contact",
+            "destination": "/contact.html"
+        }
+    ]
+}
