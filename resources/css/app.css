@@ -1,11 +1,18 @@
-@import 'tailwindcss';
+@import "bootstrap/dist/css/bootstrap.min.css";
 
-@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
-@source '../../storage/framework/views/*.php';
-@source '../**/*.blade.php';
-@source '../**/*.js';
+/* Custom Variables & Overrides */
+:root {
+    --bs-body-font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    --bs-body-color: #1e293b;
+    --bs-body-bg: #ffffff;
+}
 
-@theme {
-    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
-        'Segoe UI Symbol', 'Noto Color Emoji';
+[data-bs-theme='dark'] {
+    --bs-body-color: #f1f5f9;
+    --bs-body-bg: #0f172a;
+}
+
+/* Custom Styles */
+body {
+    transition: background-color 0.3s ease, color 0.3s ease;
 }

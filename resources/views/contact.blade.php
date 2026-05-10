@@ -5,89 +5,93 @@
 
 @section('content')
 <!-- Breadcrumb -->
-<div class="bg-slate-50 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-        <nav class="flex text-sm">
-            <a href="/" class="text-blue-600 dark:text-blue-400 hover:underline">Home</a>
-            <span class="mx-2 text-slate-600 dark:text-slate-400">/</span>
-            <span class="text-slate-900 dark:text-white">Contact</span>
+<nav class="bg-light border-bottom py-3">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="/">Home</a></li>
+                <li class="breadcrumb-item active">Contact</li>
+            </ol>
         </nav>
     </div>
-</div>
+</nav>
 
 <!-- Hero Section -->
-<section class="py-16 sm:py-24 bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-slate-800 dark:to-slate-700">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h1 class="text-4xl sm:text-5xl font-bold mb-4 text-slate-900 dark:text-white">Get In Touch</h1>
-        <p class="text-lg text-slate-700 dark:text-slate-300 max-w-2xl mx-auto">
+<section class="py-5 py-md-6 bg-light">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold mb-3">Get In Touch</h1>
+        <p class="lead text-muted">
             Have a project in mind or want to collaborate? I'd love to hear from you. Let me know how I can help!
         </p>
     </div>
 </section>
 
 <!-- Contact Section -->
-<section class="py-16 sm:py-24 bg-white dark:bg-slate-900">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
+<section class="py-5 py-md-6 bg-white">
+    <div class="container">
+        <div class="row g-5">
             <!-- Contact Information -->
-            <div class="lg:col-span-1">
-                <div class="space-y-8">
+            <div class="col-lg-4">
+                <div class="d-flex flex-column gap-4">
                     <!-- Email -->
                     <div>
-                        <div class="flex items-center mb-3">
-                            <div class="w-12 h-12 bg-blue-100 dark:bg-blue-900 rounded-lg flex items-center justify-center">
-                                <svg class="w-6 h-6 text-blue-600 dark:text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="p-3 bg-primary bg-opacity-10 rounded-3 me-3">
+                                <svg class="bi text-primary" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2V12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1H2zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741z"/>
                                 </svg>
                             </div>
-                            <h3 class="text-lg font-bold text-slate-900 dark:text-white ml-3">Email</h3>
+                            <h3 class="fw-bold mb-0">Email</h3>
                         </div>
-                        <p class="text-slate-700 dark:text-slate-300">david@example.com</p>
-                        <a href="mailto:david@example.com" class="text-blue-600 dark:text-blue-400 hover:underline">Send me an email</a>
+                        <p class="text-muted mb-2">david@example.com</p>
+                        <a href="mailto:david@example.com" class="text-decoration-none">Send me an email</a>
                     </div>
 
                     <!-- Phone -->
                     <div>
-                        <div class="flex items-center mb-3">
-                            <div class="w-12 h-12 bg-green-100 dark:bg-green-900 rounded-lg flex items-center justify-center">
-                                <svg class="w-6 h-6 text-green-600 dark:text-green-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 00.948.684l1.498 4.493a1 1 0 00.502.609l2.01 1.084a1 1 0 001.092-.218l1.795-1.794a1 1 0 011.414 0l2.121 2.121a1 1 0 010 1.414l-1.794 1.795a1 1 0 00-.218 1.092l1.084 2.01a1 1 0 00.609.502l4.493 1.498a1 1 0 00.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="p-3 bg-success bg-opacity-10 rounded-3 me-3">
+                                <svg class="bi text-success" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063l-1.844 2.652c-.457.656-.457 1.45 0 2.105l7.844 11.256c.457.657 1.228.657 1.686 0l1.844-2.652c.457-.656.457-1.45 0-2.105L3.654 1.328zM1.884.511a1.745 1.745 0 0 1 2.612.163l2.289 2.885a1.738 1.738 0 0 1 0 2.186L2.642 10.071a1.745 1.745 0 0 1-2.612-.162l-.289-.443-.445.049a2.099 2.099 0 0 0-2.1 2.1v.850c0 1.1.9 2 2 2h.800a2.099 2.099 0 0 0 2.1-2.1v-.75a.099.099 0 0 1 .099-.1h.027a.099.099 0 0 1 .099.1v.75a3.100 3.100 0 0 1-3.1 3.1h-.8a3 3 0 0 1-3-3v-.85a3.099 3.099 0 0 1 3.1-3.1c.052 0 .101.009.15.022a1.645 1.645 0 0 1 1.234-1.738l2.289-2.885.443-.653-.045-.992c-.052-.055-.1-.11-.15-.163L1.884.511z"/>
                                 </svg>
                             </div>
-                            <h3 class="text-lg font-bold text-slate-900 dark:text-white ml-3">Phone</h3>
+                            <h3 class="fw-bold mb-0">Phone</h3>
                         </div>
-                        <p class="text-slate-700 dark:text-slate-300">+62 123 4567 8901</p>
-                        <a href="tel:+621234567890" class="text-blue-600 dark:text-blue-400 hover:underline">Call me</a>
+                        <p class="text-muted mb-2">+62 123 4567 8901</p>
+                        <a href="tel:+621234567890" class="text-decoration-none">Call me</a>
                     </div>
 
                     <!-- Location -->
                     <div>
-                        <div class="flex items-center mb-3">
-                            <div class="w-12 h-12 bg-red-100 dark:bg-red-900 rounded-lg flex items-center justify-center">
-                                <svg class="w-6 h-6 text-red-600 dark:text-red-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                        <div class="d-flex align-items-center mb-3">
+                            <div class="p-3 bg-danger bg-opacity-10 rounded-3 me-3">
+                                <svg class="bi text-danger" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/>
                                 </svg>
                             </div>
-                            <h3 class="text-lg font-bold text-slate-900 dark:text-white ml-3">Location</h3>
+                            <h3 class="fw-bold mb-0">Location</h3>
                         </div>
-                        <p class="text-slate-700 dark:text-slate-300">
-                            Jakarta, Indonesia
-                        </p>
+                        <p class="text-muted">Jakarta, Indonesia</p>
                     </div>
 
                     <!-- Social Links -->
                     <div>
-                        <h3 class="text-lg font-bold text-slate-900 dark:text-white mb-4">Follow Me</h3>
-                        <div class="flex gap-4">
-                            <a href="https://github.com" target="_blank" class="w-10 h-10 bg-slate-200 dark:bg-slate-700 rounded-lg flex items-center justify-center hover:bg-slate-300 dark:hover:bg-slate-600 transition">
-                                <svg class="w-5 h-5 text-slate-900 dark:text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.6.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v 3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        <h3 class="fw-bold mb-3">Follow Me</h3>
+                        <div class="d-flex gap-3">
+                            <a href="https://github.com" target="_blank" class="btn btn-light btn-sm p-2">
+                                <svg class="bi" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                                </svg>
                             </a>
-                            <a href="https://linkedin.com" target="_blank" class="w-10 h-10 bg-slate-200 dark:bg-slate-700 rounded-lg flex items-center justify-center hover:bg-slate-300 dark:hover:bg-slate-600 transition">
-                                <svg class="w-5 h-5 text-slate-900 dark:text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.475-2.236-1.986-2.236-1.081 0-1.722.731-2.004 1.438-.103.25-.129.599-.129.948v5.419h-3.554s.05-8.736 0-9.646h3.554v1.364c.429-.66 1.191-1.6 2.897-1.6 2.117 0 3.704 1.385 3.704 4.362v5.52zM5.337 9.433c-1.144 0-1.915-.762-1.915-1.715 0-.955.77-1.715 1.916-1.715 1.144 0 1.914.76 1.914 1.715 0 .953-.77 1.715-1.914 1.715zm1.575 11.019H3.762V9.807h3.15v10.645zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.225 0z"/></svg>
+                            <a href="https://linkedin.com" target="_blank" class="btn btn-light btn-sm p-2">
+                                <svg class="bi" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+                                </svg>
                             </a>
-                            <a href="https://twitter.com" target="_blank" class="w-10 h-10 bg-slate-200 dark:bg-slate-700 rounded-lg flex items-center justify-center hover:bg-slate-300 dark:hover:bg-slate-600 transition">
-                                <svg class="w-5 h-5 text-slate-900 dark:text-white" fill="currentColor" viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2s9 5 20 5a9.5 9.5 0 00-9-5.5c4.75 2.25 7-7 7-7z"/></svg>
+                            <a href="https://twitter.com" target="_blank" class="btn btn-light btn-sm p-2">
+                                <svg class="bi" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.491-.047 3.293 3.293 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/>
+                                </svg>
                             </a>
                         </div>
                     </div>
@@ -95,14 +99,14 @@
             </div>
 
             <!-- Contact Form -->
-            <div class="lg:col-span-2">
-                <form action="/contact" method="POST" class="bg-slate-50 dark:bg-slate-800 p-8 rounded-lg">
+            <div class="col-lg-8">
+                <form action="/contact" method="POST" class="bg-light p-4 p-md-5 rounded-3">
                     @csrf
                     
                     @if ($errors->any())
-                        <div class="mb-6 p-4 bg-red-100 dark:bg-red-900 border border-red-400 dark:border-red-700 text-red-800 dark:text-red-200 rounded-lg">
-                            <p class="font-semibold mb-2">Please fix the following errors:</p>
-                            <ul class="list-disc list-inside space-y-1">
+                        <div class="alert alert-danger mb-4">
+                            <p class="fw-bold mb-2">Please fix the following errors:</p>
+                            <ul class="list-unstyled ms-3">
                                 @foreach ($errors->all() as $error)
                                     <li>{{ $error }}</li>
                                 @endforeach
@@ -111,68 +115,60 @@
                     @endif
 
                     @if (session('success'))
-                        <div class="mb-6 p-4 bg-green-100 dark:bg-green-900 border border-green-400 dark:border-green-700 text-green-800 dark:text-green-200 rounded-lg">
-                            <p class="font-semibold">✓ {{ session('success') }}</p>
+                        <div class="alert alert-success mb-4">
+                            <p class="fw-bold mb-0">✓ {{ session('success') }}</p>
                         </div>
                     @endif
 
                     <!-- Name Field -->
-                    <div class="mb-6">
-                        <label for="name" class="block text-sm font-semibold text-slate-900 dark:text-white mb-2">
-                            Full Name *
-                        </label>
+                    <div class="mb-4">
+                        <label for="name" class="form-label fw-bold">Full Name *</label>
                         <input 
                             type="text" 
                             id="name" 
                             name="name" 
                             value="{{ old('name') }}"
-                            class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400"
+                            class="form-control"
                             placeholder="Your name"
                             required
                         >
                     </div>
 
                     <!-- Email Field -->
-                    <div class="mb-6">
-                        <label for="email" class="block text-sm font-semibold text-slate-900 dark:text-white mb-2">
-                            Email Address *
-                        </label>
+                    <div class="mb-4">
+                        <label for="email" class="form-label fw-bold">Email Address *</label>
                         <input 
                             type="email" 
                             id="email" 
                             name="email" 
                             value="{{ old('email') }}"
-                            class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400"
+                            class="form-control"
                             placeholder="your.email@example.com"
                             required
                         >
                     </div>
 
                     <!-- Subject Field -->
-                    <div class="mb-6">
-                        <label for="subject" class="block text-sm font-semibold text-slate-900 dark:text-white mb-2">
-                            Subject *
-                        </label>
+                    <div class="mb-4">
+                        <label for="subject" class="form-label fw-bold">Subject *</label>
                         <input 
                             type="text" 
                             id="subject" 
                             name="subject" 
                             value="{{ old('subject') }}"
-                            class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400"
+                            class="form-control"
                             placeholder="What is this about?"
                             required
                         >
                     </div>
 
                     <!-- Category Field -->
-                    <div class="mb-6">
-                        <label for="category" class="block text-sm font-semibold text-slate-900 dark:text-white mb-2">
-                            Category
-                        </label>
+                    <div class="mb-4">
+                        <label for="category" class="form-label fw-bold">Category</label>
                         <select 
                             id="category" 
                             name="category"
-                            class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400"
+                            class="form-select"
                         >
                             <option value="">Select a category</option>
                             <option value="project">Project Inquiry</option>
@@ -183,29 +179,25 @@
                     </div>
 
                     <!-- Message Field -->
-                    <div class="mb-6">
-                        <label for="message" class="block text-sm font-semibold text-slate-900 dark:text-white mb-2">
-                            Message *
-                        </label>
+                    <div class="mb-4">
+                        <label for="message" class="form-label fw-bold">Message *</label>
                         <textarea 
                             id="message" 
                             name="message" 
                             rows="6"
-                            class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400"
+                            class="form-control"
                             placeholder="Tell me about your project or inquiry..."
                             required
                         >{{ old('message') }}</textarea>
                     </div>
 
                     <!-- Budget Field (Optional) -->
-                    <div class="mb-6">
-                        <label for="budget" class="block text-sm font-semibold text-slate-900 dark:text-white mb-2">
-                            Budget (Optional)
-                        </label>
+                    <div class="mb-4">
+                        <label for="budget" class="form-label fw-bold">Budget (Optional)</label>
                         <select 
                             id="budget" 
                             name="budget"
-                            class="w-full px-4 py-2 border border-slate-300 dark:border-slate-600 rounded-lg bg-white dark:bg-slate-700 text-slate-900 dark:text-white focus:outline-none focus:ring-2 focus:ring-blue-600 dark:focus:ring-blue-400"
+                            class="form-select"
                         >
                             <option value="">Select budget range</option>
                             <option value="under_1m">Under $1,000</option>
@@ -216,24 +208,25 @@
                     </div>
 
                     <!-- Checkbox -->
-                    <div class="mb-6">
-                        <label class="flex items-center">
+                    <div class="mb-4">
+                        <div class="form-check">
                             <input 
                                 type="checkbox" 
                                 name="agree" 
-                                class="w-4 h-4 text-blue-600 border-slate-300 rounded focus:ring-blue-600"
+                                id="agree"
+                                class="form-check-input"
                                 required
                             >
-                            <span class="ml-2 text-sm text-slate-700 dark:text-slate-300">
+                            <label class="form-check-label" for="agree">
                                 I agree to the privacy policy and terms of service *
-                            </span>
-                        </label>
+                            </label>
+                        </div>
                     </div>
 
                     <!-- Submit Button -->
                     <button 
                         type="submit"
-                        class="w-full px-6 py-3 bg-blue-600 text-white font-semibold rounded-lg hover:bg-blue-700 transition"
+                        class="btn btn-primary btn-lg w-100"
                     >
                         Send Message
                     </button>
@@ -244,57 +237,75 @@
 </section>
 
 <!-- FAQ Section -->
-<section class="py-16 sm:py-24 bg-slate-50 dark:bg-slate-800">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <h2 class="text-3xl font-bold mb-4 text-slate-900 dark:text-white">Frequently Asked Questions</h2>
-            <div class="w-16 h-1 bg-blue-600 mx-auto"></div>
+<section class="py-5 py-md-6 bg-light">
+    <div class="container">
+        <div class="row justify-content-center mb-5">
+            <div class="col-md-8 text-center">
+                <h2 class="display-5 fw-bold mb-4">Frequently Asked Questions</h2>
+                <div class="border-top border-primary" style="width: 60px; margin: 0 auto; height: 3px;"></div>
+            </div>
         </div>
 
-        <div class="space-y-6">
-            <!-- FAQ 1 -->
-            <details class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
-                <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 dark:text-white">
-                    What is your typical project timeline?
-                    <span class="text-blue-600">+</span>
-                </summary>
-                <p class="text-slate-700 dark:text-slate-300 mt-4">
-                    Project timeline depends on complexity and scope. Small projects (landing pages, blogs) typically take 2-4 weeks, while medium projects (e-commerce sites, web apps) take 4-8 weeks. Complex custom applications may take 2-3 months or more.
-                </p>
-            </details>
+        <div class="row justify-content-center">
+            <div class="col-md-10">
+                <div class="accordion" id="faqAccordion">
+                    <!-- FAQ 1 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                                What is your typical project timeline?
+                            </button>
+                        </h2>
+                        <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Project timeline depends on complexity and scope. Small projects (landing pages, blogs) typically take 2-4 weeks, while medium projects (e-commerce sites, web apps) take 4-8 weeks. Complex custom applications may take 2-3 months or more.
+                            </div>
+                        </div>
+                    </div>
 
-            <!-- FAQ 2 -->
-            <details class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
-                <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 dark:text-white">
-                    Do you offer maintenance and support after project completion?
-                    <span class="text-blue-600">+</span>
-                </summary>
-                <p class="text-slate-700 dark:text-slate-300 mt-4">
-                    Yes! I offer ongoing maintenance and support packages. This includes bug fixes, security updates, performance optimization, and feature enhancements. We can discuss the best support plan for your needs.
-                </p>
-            </details>
+                    <!-- FAQ 2 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                                Do you offer maintenance and support after project completion?
+                            </button>
+                        </h2>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Yes! I offer ongoing maintenance and support packages. This includes bug fixes, security updates, performance optimization, and feature enhancements. We can discuss the best support plan for your needs.
+                            </div>
+                        </div>
+                    </div>
 
-            <!-- FAQ 3 -->
-            <details class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
-                <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 dark:text-white">
-                    What technologies do you work with?
-                    <span class="text-blue-600">+</span>
-                </summary>
-                <p class="text-slate-700 dark:text-slate-300 mt-4">
-                    I primarily work with Laravel, Vue.js, Tailwind CSS, PHP, and MySQL. I'm also experienced with HTML5, CSS3, JavaScript, and various other modern web technologies. I'm always learning new tools and frameworks!
-                </p>
-            </details>
+                    <!-- FAQ 3 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                                What technologies do you work with?
+                            </button>
+                        </h2>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                I primarily work with Laravel, Vue.js, Bootstrap 5, PHP, and MySQL. I'm also experienced with HTML5, CSS3, JavaScript, and various other modern web technologies. I'm always learning new tools and frameworks!
+                            </div>
+                        </div>
+                    </div>
 
-            <!-- FAQ 4 -->
-            <details class="bg-white dark:bg-slate-900 p-6 rounded-lg shadow-md">
-                <summary class="flex justify-between items-center cursor-pointer font-semibold text-slate-900 dark:text-white">
-                    How do you handle project communication?
-                    <span class="text-blue-600">+</span>
-                </summary>
-                <p class="text-slate-700 dark:text-slate-300 mt-4">
-                    Clear communication is key! I use email, Slack, or Zoom calls for regular updates. I provide progress reports and am always available for questions. I believe in keeping clients informed every step of the way.
-                </p>
-            </details>
+                    <!-- FAQ 4 -->
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                                How do you handle project communication?
+                            </button>
+                        </h2>
+                        <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                            <div class="accordion-body">
+                                Clear communication is key! I use email, Slack, or Zoom calls for regular updates. I provide progress reports and am always available for questions. I believe in keeping clients informed every step of the way.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
         </div>
     </div>
 </section>

@@ -5,49 +5,42 @@
 
 @section('content')
 <!-- Breadcrumb -->
-<div class="bg-slate-50 dark:bg-slate-800 border-b border-slate-200 dark:border-slate-700">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-        <nav class="flex text-sm">
-            <a href="/" class="text-blue-600 dark:text-blue-400 hover:underline">Home</a>
-            <span class="mx-2 text-slate-600 dark:text-slate-400">/</span>
-            <span class="text-slate-900 dark:text-white">Projects</span>
+<nav class="bg-light border-bottom py-3">
+    <div class="container">
+        <nav aria-label="breadcrumb">
+            <ol class="breadcrumb mb-0">
+                <li class="breadcrumb-item"><a href="/">Home</a></li>
+                <li class="breadcrumb-item active">Projects</li>
+            </ol>
         </nav>
     </div>
-</div>
+</nav>
 
 <!-- Hero Section -->
-<section class="py-16 sm:py-24 bg-gradient-to-r from-blue-50 to-indigo-50 dark:from-slate-800 dark:to-slate-700">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <h1 class="text-4xl sm:text-5xl font-bold mb-4 text-slate-900 dark:text-white">My Projects</h1>
-        <p class="text-lg text-slate-700 dark:text-slate-300 max-w-2xl mx-auto">
+<section class="py-5 py-md-6 bg-light">
+    <div class="container text-center">
+        <h1 class="display-4 fw-bold mb-3">My Projects</h1>
+        <p class="lead text-muted">
             Explore the projects I've worked on. Each project showcases different skills and technologies.
         </p>
     </div>
 </section>
 
 <!-- Filter Section -->
-<section class="py-12 bg-white dark:bg-slate-900 border-b border-slate-200 dark:border-slate-700">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="flex flex-wrap gap-3">
-            <button class="px-4 py-2 bg-blue-600 text-white rounded-lg font-semibold hover:bg-blue-700 transition">
-                All Projects
-            </button>
-            <button class="px-4 py-2 border border-slate-300 dark:border-slate-600 text-slate-900 dark:text-white rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition">
-                Web Applications
-            </button>
-            <button class="px-4 py-2 border border-slate-300 dark:border-slate-600 text-slate-900 dark:text-white rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition">
-                Frontend
-            </button>
-            <button class="px-4 py-2 border border-slate-300 dark:border-slate-600 text-slate-900 dark:text-white rounded-lg hover:bg-slate-50 dark:hover:bg-slate-800 transition">
-                Backend
-            </button>
+<section class="py-3 bg-white border-bottom">
+    <div class="container">
+        <div class="d-flex flex-wrap gap-2">
+            <button class="btn btn-primary">All Projects</button>
+            <button class="btn btn-outline-primary">Web Applications</button>
+            <button class="btn btn-outline-primary">Frontend</button>
+            <button class="btn btn-outline-primary">Backend</button>
         </div>
     </div>
 </section>
 
 <!-- Projects Grid -->
-<section class="py-16 sm:py-24 bg-white dark:bg-slate-900">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+<section class="py-5 py-md-6 bg-white">
+    <div class="container">
         <div class="grid grid-cols-1 gap-8">
             <!-- Project 1 -->
             <div class="bg-slate-50 dark:bg-slate-800 rounded-lg overflow-hidden shadow-md hover:shadow-lg transition">
